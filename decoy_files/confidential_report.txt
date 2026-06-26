@@ -1,0 +1,5 @@
+CONFIDENTIAL REPORT
+
+This is a mock decoy file used for a local cybersecurity portfolio project.
+
+No real sensitive information is stored here.
